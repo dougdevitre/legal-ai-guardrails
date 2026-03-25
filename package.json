@@ -1,0 +1,48 @@
+{
+  "name": "@justice-os/ai-guardrails",
+  "version": "0.1.0",
+  "description": "AI safety SDK for justice use — prompt validation, legal disclaimers, risk scoring, and audit logging",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "lint": "eslint src/ --ext .ts",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "type-check": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "justice",
+    "legal",
+    "ai-safety",
+    "guardrails",
+    "llm",
+    "prompt-validation",
+    "pii-detection",
+    "disclaimer",
+    "access-to-justice"
+  ],
+  "author": "Justice OS Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dougdevitre/legal-ai-guardrails.git"
+  },
+  "dependencies": {
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/uuid": "^9.0.0",
+    "eslint": "^8.50.0",
+    "jest": "^29.7.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {},
+  "files": [
+    "dist"
+  ]
+}
